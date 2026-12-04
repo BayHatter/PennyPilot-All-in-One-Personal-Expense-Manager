@@ -40,7 +40,7 @@ Whether you want to record daily expenses, organize multiple accounts, plan mont
 
 **Chrome Web Store:** Coming Soon
 
-**Microsoft Edge Add-ons:** Coming Soon
+**Microsoft Edge Add-ons:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pennypilot-%E2%80%93-allinone-p/okphilfmlbickdnobkcgcchfjdifnnae)
 
 **Firefox Add-ons:** Coming Soon
 
